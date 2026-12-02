@@ -6,9 +6,28 @@
 
 **Federal Register:** [91 FR 74970](https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors) (document 2026-23529, November 19, 2026)
 
-**Status:** Prepared for submission Nov 30, 2026; regulations.gov comment page not open as of Nov 30, 2026.
+**Update, Dec 1, 2026: portal fixed.** The regulations.gov docket for this rule is now open. You can submit a comment. See [How to comment](#how-to-comment) below.
 
-**Use this as a template.** This is Digital Knowledge's comment on the interim final rule. You may adapt it and submit your own comment to the Bureau of Industry and Security once the regulations.gov docket is open. The letter below is the text prepared for filing. It uses super intelligence (SI) language.
+**Status:** Prepared for submission Nov 30, 2026. As of Dec 1, 2026, the regulations.gov comment page is open (document [BIS-2026-0628-0001](https://www.regulations.gov/commenton/BIS-2026-0628-0001)). The letter below has not yet been filed.
+
+## How to comment
+
+Comments are due by January 19, 2027, at 11:59 PM ET.
+
+You can submit a comment in either of these ways:
+
+1. Use the "Submit a public comment" form on the [Federal Register rule page](https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors). That form submits to Commerce through regulations.gov.
+2. Use the regulations.gov comment form: <https://www.regulations.gov/commenton/BIS-2026-0628-0001>
+
+**Use this as a template.** This is Digital Knowledge's comment on the interim final rule. You may adapt it and submit your own comment to the Bureau of Industry and Security. The letter below is the text prepared for filing. It uses super intelligence (SI) language.
+
+## History: Nov 30, 2026 — comment page was not open
+
+**Status as of Nov 30, 2026:** Prepared for submission Nov 30, 2026; regulations.gov comment page not open as of Nov 30, 2026.
+
+On Nov 30, 2026, the Federal Register told the public to comment under docket BIS-2026-0628 through January 19, 2027, but that docket did not exist on regulations.gov. The API returned HTTP 404: "The docket with the specified ID could not be found." The rule's portal copy at the time, BIS_FRDOC_0001-0725, showed as Closed for Comments, with no Comment button. Those captures are on file.
+
+The docket BIS-2026-0628 appeared on Dec 1, 2026 (regulations.gov `modifyDate` 2026-12-01T17:19:15Z, about 11:19 AM CT). As of the evening of Dec 1, document BIS-2026-0628-0001 shows as open for comment, and the Federal Register page points to that comment form.
 
 ---
 
