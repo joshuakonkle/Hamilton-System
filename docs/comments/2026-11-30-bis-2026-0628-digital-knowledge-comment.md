@@ -8,7 +8,9 @@
 
 **Update, Dec 1, 2026: portal fixed.** The regulations.gov docket for this rule is now open. You can submit a comment. See [How to comment](#how-to-comment) below.
 
-**Status:** Prepared for submission Nov 30, 2026. As of Dec 1, 2026, the regulations.gov comment page is open (document [BIS-2026-0628-0001](https://www.regulations.gov/commenton/BIS-2026-0628-0001)). The letter below has not yet been filed.
+**Status:** Prepared for submission Nov 30, 2026. As of Dec 1, 2026, the regulations.gov comment page is open (document [BIS-2026-0628-0001](https://www.regulations.gov/commenton/BIS-2026-0628-0001)).
+
+**Filed:** December 1, 2026, 7:58 PM CT, on regulations.gov, docket BIS-2026-0628, tracking number mx5-h84l-wbnd. As of December 4, 2026, 3:21 PM CT, it had not appeared as a posted public comment in the regulations.gov v4 API (tracking number not found; the API listed zero comments on this docket).
 
 ## How to comment
 
