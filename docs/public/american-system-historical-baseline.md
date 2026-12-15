@@ -68,10 +68,11 @@ Jackson vetoed the Maysville Road bill on 27 May 1830 and the Bank recharter on 
 ### Henry C. Carey — productive power
 Carey is the mid-link Hamilton → Clay / Whig → **Carey** → Lincoln → McKinley. Where Clay defended the American System in Congress, Carey argued why protection and a home market build **productive power** — capacity that compounds — rather than labor and plant as cheap inputs to arbitrage. Prior results: not only a tariff speech. Production and home capability over rented benches.
 
-The Clay speech above is the defense in Congress. Carey is the economist who showed how a home market builds the productive power that compounds. Lincoln, below, is the next figure in that succession. That line of thinkers is the American School.
+The Clay speech above is the defense in Congress. Carey is the economist who showed how a home market builds the productive power that compounds. Lincoln, below, is the next figure in that succession. That line of thinkers is the American System tradition. Carey's circle called themselves the American School of political economy, and books by Carey's followers were taught at the University of Pennsylvania after the Civil War.
 
 - [*The Harmony of Interests, Agricultural, Manufacturing, and Commercial* (1851)](https://archive.org/details/cu31924030185056)
 - [*Principles of Social Science*, Vol. 1 (1858)](https://archive.org/details/socialscience01carerich)
+- Secondary source for the sentence above: [Michael Hudson, *America's Protectionist Takeoff 1815–1914: The Neglected American School of Political Economy* (ISLET, 2010)](https://www.islet-verlag.de/Protectionism-Inhalt.html)
 
 ### Abraham Lincoln
 - Collection of his tariff and American System statements (including early platform language affirming the national bank, internal improvements, and high protective tariff).  
@@ -111,6 +112,35 @@ Use these sources to:
 Modern examples (such as deliberate replacement of non-sovereign CDL drivers with American veterans) are contemporary expressions of the same principles.
 
 This baseline is intended as a living resource. Future updates may add additional primary texts, modern applications, or cross-references to strategy frameworks developed for state and local use.
+
+## Current statesmen and stateswomen: rhetoric to watch
+
+Words from current officials, in office now or earlier, who name the American System, Hamiltonian political economy, or a named predecessor (Hamilton, Clay, Carey, Lincoln, McKinley). Lines from an earlier office carry the date and the role at the time. These are rhetoric to watch until American jobs and capacity show up.
+
+### Vice President JD Vance
+- Interview with Michael Knowles, *The Daily Wire*, June 30, 2026:  
+  "American economic policy on the right is now much more Alexander Hamilton than it is Milton Friedman."  
+  Source: [The Daily Wire](https://www.dailywire.com/news/jd-vance-lays-out-post-trump-conservative-vision-in-interview-with-michael-knowles). Rhetoric to watch until American jobs and capacity show up.
+
+### U.S. Department of the Treasury: Secretary Scott Bessent
+- Economic Club of New York, June 23, 2026 (as prepared for delivery):  
+  "We have rediscovered at great cost what Hamilton taught us around the time of our founding: that every nation 'ought to endeavor to possess within itself all the essentials of national supply.'"  
+  Source: [U.S. Department of the Treasury](https://home.treasury.gov/news/press-releases/sb0539). Hamilton's words are from the *Report on the Subject of Manufactures* (1791), listed under Primary Sources above. Rhetoric to watch until American jobs and capacity show up.
+
+### U.S. Department of State: Secretary Marco Rubio (quoted from his Senate years)
+- Sen. Marco Rubio, Henry Clay Lecture in Political Economy (American Compass), December 8, 2021:  
+  "In his first speech to the Senate, Henry Clay warned them, quote, some have been engaged to overthrow the American System and to substitute the foreign."  
+  Source: [video on Senator Marco Rubio's YouTube channel, at about 18:47](https://www.youtube.com/watch?v=uT2HqsK6XZY&t=1127s). The wording is from a machine transcript of this video and has not yet been checked by ear. His adapted text, ["Trading It All Away"](https://americancompass.org/trading-it-all-away/) (December 10, 2021), carries the passage, with minor wording differences. Clay's speech is listed under Primary Sources above. Rhetoric to watch until American jobs and capacity show up.
+
+### U.S. Department of Transportation (Secretary Sean Duffy; no line of his own on file)
+- Michael Rutherford, first Assistant Secretary of the Office of Multimodal Freight Infrastructure and Policy, U.S. Department of Transportation. State Department Foreign Press Center, June 1, 2026:  
+  "Reflecting on the lessons from our past, many of us have been particularly drawn to the multi-century legacy of what long ago was dubbed the American system as we ponder what its modern execution entails for us today. Alexander Hamilton seeded the early principles of this idea in his report on the subject of manufacturers [sic]."  
+  Source: [U.S. Department of State](https://www.state.gov/briefings-foreign-press-centers/american-supply-chain-renaissance); title: [U.S. Department of Transportation biography](https://www.transportation.gov/mission/michael-rutherford). Context, later in the same remarks, on carrying out DOT's 2026 National Freight Strategic Plan: "Of course, the true test of our 2026 strategy lies in its implementation. Pinpointing a weak link on a map is the easy part. The real work is rallying the funding, cutting through the red tape, and orchestrating modernization across various levels of government and private enterprise. Under the leadership of Secretary Duffy, that is exactly what we are doing." Rhetoric to watch until American jobs and capacity show up.
+
+### Office of the U.S. Trade Representative: Ambassador Jamieson Greer
+- Davos USA House, January 20, 2026 (as prepared for delivery):  
+  "The project that Hamilton began was undone by a U.S. experiment in so-called free trade—one that tied America's hands behind its back while failing to address the practices of countries that had weaponized our methods."  
+  Source: [Office of the U.S. Trade Representative](https://ustr.gov/about/policy-offices/press-office/speeches-and-remarks/2026/hamilton-today-trade-and-us-economic-strategy); speaker named in the [USTR press release of January 23, 2026](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/january/ambassador-jamieson-greer-outlines-how-president-trump-reviving-americas-historic-trade-playbook). Rhetoric to watch until American jobs and capacity show up.
 
 Next, start the diagnostic at [/start](/start). Then take the same questions to a local seat at [/local](/local).
 
