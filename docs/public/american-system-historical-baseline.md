@@ -68,10 +68,11 @@ Jackson vetoed the Maysville Road bill on 27 May 1830 and the Bank recharter on 
 ### Henry C. Carey — productive power
 Carey is the mid-link Hamilton → Clay / Whig → **Carey** → Lincoln → McKinley. Where Clay defended the American System in Congress, Carey argued why protection and a home market build **productive power** — capacity that compounds — rather than labor and plant as cheap inputs to arbitrage. Prior results: not only a tariff speech. Production and home capability over rented benches.
 
-The Clay speech above is the defense in Congress. Carey is the economist who showed how a home market builds the productive power that compounds. Lincoln, below, is the next figure in that succession. That line of thinkers is the American School.
+The Clay speech above is the defense in Congress. Carey is the economist who showed how a home market builds the productive power that compounds. Lincoln, below, is the next figure in that succession. That line of thinkers is the American System tradition. Carey's circle called themselves the American School of political economy, and books by Carey's followers were taught at the University of Pennsylvania after the Civil War.
 
 - [*The Harmony of Interests, Agricultural, Manufacturing, and Commercial* (1851)](https://archive.org/details/cu31924030185056)
 - [*Principles of Social Science*, Vol. 1 (1858)](https://archive.org/details/socialscience01carerich)
+- Secondary source for the sentence above: [Michael Hudson, *America's Protectionist Takeoff 1815–1914: The Neglected American School of Political Economy* (ISLET, 2010)](https://www.islet-verlag.de/Protectionism-Inhalt.html)
 
 ### Abraham Lincoln
 - Collection of his tariff and American System statements (including early platform language affirming the national bank, internal improvements, and high protective tariff).  
